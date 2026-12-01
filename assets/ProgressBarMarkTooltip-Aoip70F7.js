@@ -1,0 +1,1 @@
+import{Tooltip as e}from"./Tooltip-ZSK51Jhs.js";import{t}from"./react-runtime-C1iE8mnY.js";var n=t();function r({content:t,children:r}){return(0,n.jsx)(e,{content:t,placement:`above`,focusTrigger:`always`,children:r})}export{r as default};
