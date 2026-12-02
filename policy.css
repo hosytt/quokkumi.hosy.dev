@@ -1,0 +1,19 @@
+:root {
+  color-scheme: light dark;
+  background: light-dark(#f4f1e8, #182523);
+  color: light-dark(#283d35, #f1efe3);
+  font: 100%/1.7 system-ui, sans-serif;
+}
+main {
+  max-width: 46rem;
+  margin: auto;
+  padding: clamp(1.25rem, 5vw, 3rem);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+h1, h2 { line-height: 1.35; }
+h2 { margin-top: 2rem; font-size: 1.25rem; }
+li + li { margin-top: .65rem; }
+ol, ul { padding-inline-start: 1.6rem; }
+a { color: light-dark(#366650, #abd5bb); text-underline-offset: .2em; }
+footer { margin-top: 2rem; padding-block: 1rem; border-top: 1px solid; }
