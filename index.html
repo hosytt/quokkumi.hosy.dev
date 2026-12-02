@@ -4,16 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/assets/hosyvault-BidIm9Zz.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preload" as="image" href="/pwa/splash.webp" media="(display-mode: standalone)" />
+    <link rel="apple-touch-icon" href="/pwa/icon-180.png" />
+    <meta name="theme-color" content="#faf7ef" />
+    <style>.launch-screen{display:none}@media (display-mode:standalone){.launch-screen{background:#faf7ef;place-items:center;display:grid;position:fixed;inset:0}.launch-screen:before{content:"";aspect-ratio:1;background:url(/pwa/splash.webp) 50%/contain no-repeat;width:min(68vw,240px,75vh);-webkit-mask-image:radial-gradient(#000 62%,#0000 74%);mask-image:radial-gradient(#000 62%,#0000 74%)}}</style>
     <title>HosyVault</title>
-    <script type="module" crossorigin src="/assets/index-B1vrHJgC.js"></script>
+    <script type="module" crossorigin src="/assets/index-CRnhwm8B.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-XKyaHtl9.js">
     <link rel="modulepreload" crossorigin href="/assets/react-runtime-C1iE8mnY.js">
     <link rel="modulepreload" crossorigin href="/assets/focusOutline.stylex-z_EXlTfg.js">
     <link rel="modulepreload" crossorigin href="/assets/useMergedRefs-DAxfyDgK.js">
     <link rel="modulepreload" crossorigin href="/assets/inputHold-CZz_bEUT.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CKxwMP3R.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-CknETMqq.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div class="launch-screen" role="status" aria-label="HosyVault 여는 중"></div></div>
   </body>
 </html>
